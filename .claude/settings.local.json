@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm install *)",
+      "Bash(npm uninstall *)",
+      "Bash(./gradlew clean *)",
+      "Bash(npx react-native *)",
+      "PowerShell(npx react-native run-android)",
+      "PowerShell(Write-Output \"pwd: $\\(Get-Location\\)\"; Write-Output \"gradlew exists: $\\(Test-Path 'android\\\\gradlew.bat'\\)\")",
+      "PowerShell(Set-Location C:\\\\rn-cli-practice; Start-Process powershell -ArgumentList '-NoExit','-Command','npx react-native start'; Write-Output \"Metro launched in new window\")",
+      "WebSearch"
+    ]
+  }
+}
